@@ -25,3 +25,6 @@ Python packages required:
 - Data author: Sugrue, Dennis P.
 - Data source: https://deepblue.lib.umich.edu/data/concern/data_sets/3b591875f
 - License: CC BY-NC 4.0 - https://creativecommons.org/licenses/by-nc/4.0/
+
+### Presentation slides:
+https://docs.google.com/presentation/d/1BhKmh26Bu7wNtkFY2wnbDeZD_yONpV3nqJ5kDagYozo
